@@ -4,13 +4,24 @@ Modern remake of 魔塔100 built with Godot, focused on delivering the classic c
 
 ## Current status
 
-This repository is in active bootstrap.
+The repository now includes a runnable first playable prototype.
 
-Current foundation goals:
-- set up a runnable Godot 4 project
-- prepare macOS + iOS export prerequisites
-- establish a development log for autonomous task-based delivery
-- implement the first playable core gameplay slice next
+Included in the current build:
+- a Godot 4 project scaffold
+- a first-floor micro demo with movement and interactions
+- a simple modern placeholder HUD and board presentation
+- headless gameplay verification for the core rule loop
+
+## Current gameplay slice
+
+The current prototype supports:
+- grid movement with arrow keys or WASD
+- wall blocking
+- HP potion pickup
+- yellow key pickup
+- yellow door unlock and key consumption
+- deterministic combat against a sample enemy
+- stairs victory condition
 
 ## Planned gameplay direction
 
@@ -28,8 +39,20 @@ A rolling summary is kept in `docs/development-log.md`.
 - Engine: Godot 4
 - Target: macOS development first, iOS export support next
 
+## Run locally
+
+Graphical run:
+1. Open the project in Godot
+2. Run `scenes/Main.tscn`
+3. Use arrow keys or WASD to clear the sample floor
+
+Headless verification:
+```bash
+"/Applications/Godot.app/Contents/MacOS/Godot" --headless --path "/Users/yuxijian/claudeProjects/mota100" --script res://scripts/tests/test_game_state.gd
+```
+
 ## Next milestone
 
-1. bootstrap the Godot project
-2. create a minimal playable scene
-3. scaffold core domain systems for map, player stats, interaction, and turn resolution
+1. replace placeholder rendering with reusable tile/UI components
+2. separate level content from game rules more cleanly
+3. expand stats, enemy variety, items, and floor progression

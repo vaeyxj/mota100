@@ -39,3 +39,26 @@ Verification:
 Next:
 - open and validate the Godot project locally
 - build the first gameplay architecture slice for grid movement, map state, and interactions
+
+### 2026-03-11 - Task 002 - First playable floor prototype
+Status: completed
+
+Scope:
+- implement a first-floor playable prototype
+- add movement, walls, pickups, doors, combat, stairs, and a HUD
+- verify gameplay logic with a headless test script
+
+Architecture:
+- `GameState` owns deterministic rule resolution
+- `LevelData` provides the first sample floor layout
+- `BoardView` renders a clean placeholder board with modern block styling
+- `main.gd` builds the HUD and routes keyboard movement into the game state
+
+Verification:
+- `"/Applications/Godot.app/Contents/MacOS/Godot" --headless --path "/Users/yuxijian/claudeProjects/mota100" --script res://scripts/tests/test_game_state.gd`
+- `"/Applications/Godot.app/Contents/MacOS/Godot" --headless --path "/Users/yuxijian/claudeProjects/mota100" --quit`
+
+Next:
+- replace placeholder tiles with reusable visual components
+- split combat/data definitions from the first sample floor
+- begin floor loading and richer stat/item systems
