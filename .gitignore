@@ -6,6 +6,7 @@
 .import/
 export.cfg
 export_credentials.cfg
+export_presets.cfg
 
 # Imported translations (automatically generated from CSV files)
 *.translation
@@ -14,3 +15,36 @@ export_credentials.cfg
 .mono/
 data_*/
 mono_crash.*.json
+
+# Exported builds
+build/
+exports/
+*.ipa
+*.xcarchive
+*.xcworkspace
+*.xcodeproj
+
+# Apple / Xcode
+DerivedData/
+xcuserdata/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs and local environment
+*.log
+.env
+.env.*
